@@ -185,6 +185,22 @@
     "waitingForSpend": "Harcama bekleniyor"
   },
   "settingsPage": {
+    "account": {
+      "title": "Hesap",
+      "description": "Profiliniz, parolanız, iki adımlı doğrulama ve nerelerde oturum açık olduğu."
+    },
+    "members": {
+      "title": "Üyeler",
+      "description": "Kimler hangi rolle oturum açabilir. İzleyiciler her şeyi görür; düzenleyiciler ayrıca harcama gönderir ve sapmalara karar verir; yöneticiler ayrıca bütçeleri, kuralları, kurları ve ayarları değiştirir, üyeleri ve token'ları yönetir."
+    },
+    "signin": {
+      "title": "Oturum açma",
+      "description": "OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi, oturum açmakta kullanılabilen kimlik sağlayıcıları ve hangi gruplarının hangi rolü verdiği."
+    },
+    "tokens": {
+      "title": "API token'ları",
+      "description": "Betikler ve diğer ürünler için. Her token'ın tek bir rolü ve son kullanma tarihi vardır; gizli değer bir kez gösterilir."
+    },
     "adminsOnly": "Yalnızca yöneticiler",
     "askAnAdminOfThis": "Erişim için bu Cost'un bir yöneticisine başvurun.",
     "signOut": "Çıkış yap"
